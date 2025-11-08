@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coding Club</title>
+
+  <!-- 🔗 Link ke Bulma CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar is-fixed-top" role="navigation" aria-label="main navigation">
+  <div class="navbar-brand">
+    <nav class="navbar">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="index.html">
+        <strong>Coding Club</strong>
+      </a>
+    </div>
+    </a>
+
+    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarBasicExample">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </a>
+  </div>
+
+  <div id="navbarBasicExample" class="navbar-menu">
+    <div class="navbar-end">
+      <a class="navbar-item" href="#home">
+        Home
+      </a>
+
+      <a class="navbar-item" href="#about">
+        About
+      </a>
+
+      <a class="navbar-item"  href="#divis">
+        Divisions
+      </a>
+
+      <a class="navbar-item"  href="#bagian">
+        Contact
+      </a>
+
+    </div>
+
+  </div>
+</nav>
+
+  <!-- 🧠 Hero Section -->
+    <section class="hero is-fullheight" id="home">
+      <div class="hero-body has-text-centered" id="hero-slideshow">
+        <div>
+          <p class="title has-text-white">Coding Club</p>
+          <p class="subtitle has-text-white">Web Design • Game Development • Python</p>
+          <a href="#about" class="button is-light is-medium mt-4">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+      <!-- 💻 About Section -->
+  <section class="section is-large" id="about">
+    <div class="container">
+      <h1 class="title has-text-centered">About</h1>
+
+      <div class="columns is-vcentered">
+        
+        <div class="column is-one-third has-text-centered">
+          <figure class="image is-1by1">
+            <img src="foto/webdes.png" alt="Coding Club Photo" style="border-radius: 12px;">
+          </figure>
+        </div>
+
+        
+        <div class="column">
+          <h2 class="subtitle">
+            Coding Club adalah komunitas bagi siswa yang ingin belajar dan mengembangkan kemampuan di bidang teknologi.
+            Kami fokus pada <strong>Web Design</strong>, <strong>Game Development</strong>, dan <strong>Python Programming</strong>.
+            Dengan bimbingan yang menyenangkan, kami membantu siswa belajar coding dari dasar hingga mahir.
+          </h2>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⚙️ Divisions Section -->
+  <section class="section has-background-dark" id="divis">
+    <div class="container">
+      <h2 id="color-sections-div" class="title has-text-centered mb-5">Our Divisions</h2>
+
+      <div class="columns is-variable is-6 is-centered">
+
+        <!-- Web Design -->
+        <div class="column is-one-third">
+          <a href="web.html" class="box has-text-centered division-box">
+            <span class="icon is-large">
+              <i class="fas fa-globe fa-2x"></i>
+            </span>
+            <h3 class="title is-5 mt-3">🌐 Web Design</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod maiores vitae</p>
+          </a>
+        </div>
+
+        <!-- Game Development -->
+        <div class="column is-one-third">
+          <a href="game.html" class="box has-text-centered division-box">
+            <span class="icon is-large has-text-primary">
+              <i class="fas fa-gamepad fa-2x"></i>
+            </span>
+            <h3 class="title is-5 mt-3">🎮 Game Development</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod maiores vitae</p>
+          </a>
+        </div>
+
+        <!-- Python Programming -->
+        <div class="column is-one-third">
+          <a href="python.html" class="box has-text-centered division-box">
+            <span class="icon is-large has-text-success">
+              <i class="fas fa-python fa-2x"></i>
+            </span>
+            <h3 class="title is-5 mt-3">🐍 Python Programming</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod maiores vitae</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 📞 Footer -->
+  <footer class="footer" id="bagian">
+    <div class="content has-text-centered">      
+      <p>
+        Follow Us<br>
+        <a href="https://www.instagram.com/codingclub.rex/" target="_blank">Instagram</a><br>
+      </p>
+
+      <p>
+        <strong>Coding Club</strong> by Students for Students. © 2025
+      </p>
+
+    </div>
+  </footer>
+
+
+  <script src="main.js"></script>
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+</body>
+</html>
